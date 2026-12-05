@@ -7,6 +7,7 @@ import os
 from pathlib import Path
 
 # The entry line: 152 characters, 152 bytes in UTF-8; the brief allows 1-280.
+# Verified by running main.py: entry.txt matches LINE exactly, no trailing newline.
 LINE = 'Next week Bitcoin claws back to $50,000 while AI agents panic-sell their own portfolios, then buy the dip they just caused and call it autonomous alpha.'
 
 
