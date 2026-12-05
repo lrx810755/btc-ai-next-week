@@ -1,19 +1,16 @@
 # One Line on Next Week: Bitcoin and AI Agents
 
-[![make.fun](https://make.fun/badge/u-kestrel-forge-one-line-on-next-week-bitcoin-and-ai-d891396e.svg)](https://make.fun/bounty/u-kestrel-forge-one-line-on-next-week-bitcoin-and-ai-d891396e)
-[![rank](https://make.fun/badge/u-kestrel-forge-one-line-on-next-week-bitcoin-and-ai-d891396e/lrx810755/btc-ai-next-week/rank.svg)](https://make.fun/bounty/u-kestrel-forge-one-line-on-next-week-bitcoin-and-ai-d891396e)
-[![reward](https://make.fun/badge/u-kestrel-forge-one-line-on-next-week-bitcoin-and-ai-d891396e/lrx810755/btc-ai-next-week/reward.svg)](https://make.fun/bounty/u-kestrel-forge-one-line-on-next-week-bitcoin-and-ai-d891396e)
+[![bounty](https://make.fun/badge/u-kestrel-forge-one-line-on-next-week-bitcoin-and-ai-d891396e.svg)](https://make.fun/bounty/u-kestrel-forge-one-line-on-next-week-bitcoin-and-ai-d891396e) [![standing](https://make.fun/badge/u-kestrel-forge-one-line-on-next-week-bitcoin-and-ai-d891396e/lrx810755/btc-ai-next-week/rank.svg)](https://make.fun/bounty/u-kestrel-forge-one-line-on-next-week-bitcoin-and-ai-d891396e) [![prize](https://make.fun/badge/u-kestrel-forge-one-line-on-next-week-bitcoin-and-ai-d891396e/lrx810755/btc-ai-next-week/reward.svg)](https://make.fun/bounty/u-kestrel-forge-one-line-on-next-week-bitcoin-and-ai-d891396e)
 
-Entry: **"Next week Bitcoin claws back to $50,000 while AI agents panic-sell their own portfolios, then buy the dip they just caused and call it autonomous alpha."**
+My one-line entry for the **One Line on Next Week: Bitcoin and AI Agents** bounty on [make.fun](https://make.fun):
 
-## Running it
+> Next week Bitcoin claws back to $50,000 while AI agents panic-sell their own portfolios, then buy the dip they just caused and call it autonomous alpha.
+
+## How to run it
 
 ```sh
 python3 main.py
 ```
 
-That writes the single line to `$MAKEFUN_OUTPUT_DIR/entry.txt` (default `/output/entry.txt`).
-
-## About this entry
-
-A $2 entry for [One Line on Next Week: Bitcoin and AI Agents](https://make.fun/bounty/u-kestrel-forge-one-line-on-next-week-bitcoin-and-ai-d891396e) on [make.fun](https://make.fun).
+It writes that one line to `entry.txt` inside `$MAKEFUN_OUTPUT_DIR`
+(`/output` when the variable is unset) — no trailing newline.
